@@ -21,7 +21,7 @@ wide: true
 </section>
 
 <div class="media-frame">
-  <img src="{{ '/assets/screens.png' | relative_url }}" alt="Vier Bildschirme der App mit Demo-Daten: Heute mit nÃ¤chster Frist, PrÃ¼fung, ECTS und Note; neue Folien im Ordner ihres Moduls; Countdown bis zur Klausur; Karteikarten fÃ¼r heute" />
+  <img src="{{ '/assets/screens.png' | relative_url }}" alt="Vier iPhone-Bildschirme der App: Heute mit Frist, Prüfung, ECTS und Stundenplan; KI-Assistent über MCP; Prüfungen mit Zeitachse und Mitteilungen; Studienverlauf bis zum Abschluss" />
 </div>
 
 <section class="section">
