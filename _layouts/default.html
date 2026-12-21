@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'de' }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ page.description | default: site.description }}" />
+    <meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}" />
+    <meta property="og:description" content="{{ page.description | default: site.description }}" />
+    <meta property="og:image" content="https://studium-autopilot.github.io/assets/screens.png" />
+    <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}" />
+    <link rel="apple-touch-icon" href="{{ '/assets/icon.png' | relative_url }}" />
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}">
+          <img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="28" height="28" class="brand-icon" />
+          <span>Studium Autopilot</span>
+        </a>
+        <nav class="nav" aria-label="Navigation">
+          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Start</a>
+          <a href="{{ '/hilfe/' | relative_url }}"{% if page.url == '/hilfe/' %} aria-current="page"{% endif %}>Hilfe</a>
+          <a href="{{ '/datenschutz/' | relative_url }}"{% if page.url == '/datenschutz/' %} aria-current="page"{% endif %}>Datenschutz</a>
+          <a href="https://github.com/studium-autopilot/app">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container {% if page.wide %}main-wide{% else %}main-prose{% endif %}">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Studium Autopilot ist ein privates Open-Source-Projekt von <a href="https://github.com/pdotwalt">Philip Walter</a> und kein offizielles Angebot der Eberhard Karls Universität Tübingen. Alma, ILIAS und das Prüfungsamt bleiben maßgeblich.</p>
+        <p class="footer-links">
+          <a href="{{ '/hilfe/' | relative_url }}">Hilfe &amp; Kontakt</a>
+          <span aria-hidden="true">·</span>
+          <a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/studium-autopilot/app">Quellcode (MIT)</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://github.com/studium-autopilot/ecoba-daten">Offene Daten (CC BY 4.0)</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

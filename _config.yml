@@ -3,3 +3,8 @@ description: "Die App fürs Studium an der Universität Tübingen: Unterlagen, T
 lang: de
 exclude:
   - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
