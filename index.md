@@ -4,7 +4,7 @@ wide: true
 ---
 
 <section class="hero">
-  <span class="hero-eyebrow">Universität Tübingen · 50+ Studiengänge</span>
+  <span class="hero-eyebrow">Universität Tübingen · 100+ Studiengänge</span>
   <h1>Dein Studium an einem Ort.</h1>
   <p class="hero-lead">
     Mit einem Uni-Login bringt Studium Autopilot deine ILIAS-Unterlagen, Stundenplan, Fristen, Prüfungen, Noten,
@@ -28,7 +28,7 @@ wide: true
   <div class="section-head">
     <h2>Was die App kann</h2>
     <p>
-      Enthält Modulhandbücher und Prüfungsordnungen für über 50 Studiengänge aus 16 Fachbereichen (Bachelor, Master,
+      Enthält Modulhandbücher und Prüfungsordnungen für über 100 Studiengänge (Bachelor, Master,
       Lehramt, Nebenfach) — und funktioniert auch für jeden weiteren Studiengang an der Universität Tübingen.
     </p>
   </div>
